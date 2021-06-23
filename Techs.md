@@ -17,3 +17,16 @@ Trigger, skapa en 'history'-tabell, testa. endast trigger , ingen koppling med r
 2. Vilken tabell var föremål för Ändring
 3. vad har gjorts {create/insert, updated, delete}
 4. stämpla med datum och tid (hh:mm)
+
+
+# Servers 
+set up, internal network - behind Firewall.
+
+## Shiny Server
+- extern 
+  - för andra uppdrag, ex för naturvårdsveket
+- intern 
+  - esbase.nrm.se
+
+## rStudio Server
+- synergi-effekter , Thomas Källman -> 
