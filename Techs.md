@@ -1,7 +1,6 @@
 # R and Shiny
 
-## 
-https://datatables.net/ 
+Jag tänker mig att vi använder [DT](https://rstudio.github.io/DT/) i kombination med [Shiny Dashboard](https://rstudio.github.io/shinydashboard/index.html) för gränssnittet.
 
 
 # Databases
