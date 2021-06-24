@@ -14,3 +14,14 @@ Funktionalitet som brister idag ?
 
 Funktionalitet som tillkommer ?
 
+
+
+************************
+Tester:
+- testa funktioner
+- testprotokoll
+- YB testar enligt protokoll
+
+************************
+datatvätt:
+- openrefine
